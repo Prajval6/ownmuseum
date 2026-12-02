@@ -76,7 +76,7 @@ export const rooms: Room[] = [
     height: 6,
     floor: 'marble',
     skylights: [{ x: -3, z: 5, w: 2.2, d: 6 }, { x: 3, z: 5, w: 2.2, d: 6 }],
-    hang: { spacing: 5 },
+    hang: { spacing: 4.1 },
     props: [
       { type: 'plant', x: -5.3, z: 0.9 }, { type: 'plant', x: 5.3, z: 0.9 },
       { type: 'plant', x: -5.3, z: 9.1 }, { type: 'plant', x: 5.3, z: 9.1 },
@@ -101,7 +101,7 @@ export const rooms: Room[] = [
     height: 6.5,
     floor: 'darkMarble',
     open: true,
-    hang: { spacing: 5.4 },
+    hang: { spacing: 4.1 },
     props: [
       { type: 'fountain', x: 0, z: -19 },
       { type: 'tree', x: -5.2, z: -16 }, { type: 'tree', x: 5.2, z: -16 },
@@ -116,7 +116,7 @@ export const rooms: Room[] = [
     height: 4.8,
     floor: 'wood',
     skylights: [{ x: -7.5, z: -6, w: 4, d: 4 }],
-    hang: { spacing: 4.8 },
+    hang: { spacing: 4.1 },
     props: [
       { type: 'bench', x: -7.5, z: -6, rot: 0 },
       { type: 'plant', x: -11.7, z: -10.2 }, { type: 'plant', x: -3.3, z: -10.2 },
@@ -153,7 +153,7 @@ export const rooms: Room[] = [
     height: 4.4,
     floor: 'marble',
     skylights: [{ x: -20, z: -34, w: 3, d: 2.4 }, { x: -14, z: -34, w: 3, d: 2.4 }, { x: -8, z: -34, w: 3, d: 2.4 }],
-    hang: { spacing: 5.2 },
+    hang: { spacing: 4.3 },
     props: [
       { type: 'bench', x: -20, z: -34 }, { type: 'bench', x: -14, z: -34 }, { type: 'bench', x: -8, z: -34 },
       { type: 'plant', x: -25.2, z: -31.8 }, { type: 'plant', x: -25.2, z: -36.2 },
